@@ -1,0 +1,18 @@
+{
+  "id": "buildnext-2026",
+  "title": "BuildNext 2026 · Participant handbook",
+  "version": "1.2",
+  "source": "Fictional event organizer · demo policy",
+  "text": "# Registration\nRegistration is free. Registration closes on August 15, 2026.\n# Teams\nTeams must have between 2 and 4 members. Each team may submit up to 2 projects.\n# Eligibility\nParticipants must be at least 18 years old. Participants must be students or working professionals. Employees of the organizer are not eligible.\n# Travel\nOnly shortlisted teams are eligible for travel reimbursement. Travel reimbursement is capped at ₹5,000 per team. Valid receipts are mandatory.\n# Submissions\nLate submissions are not allowed. A public repository is required.",
+  "conditions": {
+    "all": [
+      {"field": "age", "min": 18, "evidence": "E05", "ask": "How old are you in years?"},
+      {"ask": "Are you a student, a working professional, both or neither?", "any": [
+        {"field": "student", "equals": true, "evidence": "E06", "ask": "Are you a student?"},
+        {"field": "professional", "equals": true, "evidence": "E06", "ask": "Are you a working professional?"}
+      ]},
+      {"field": "employee", "equals": false, "evidence": "E07", "ask": "Are you employed by the organizer?"},
+      {"field": "team_size", "min": 2, "max": 4, "evidence": "E03", "ask": "How many members are on your team, including you?"}
+    ]
+  }
+}

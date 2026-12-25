@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.log
+.DS_Store
+.coverage
+.pytest_cache/
+.ruff_cache/
+*.local.*
+.codex/
+.vscode/
+.idea/
+# Agent settings generated for a particular checkout contain absolute paths.
+/.mcp.json
+/.cursor/mcp.json
+/.gemini/settings.json
+/opencode.json
+/opencode.jsonc

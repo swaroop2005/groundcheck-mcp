@@ -1,0 +1,63 @@
+{
+  "model": "GPT-6 Luna via Duck.ai (Free, Fast)",
+  "method": "Manual transfer. The web chat did not call MCP. Evidence quotes were resolved locally from the returned IDs.",
+  "policy_id": "buildnext-2026",
+  "version": "1.2",
+  "visible_evidence": [
+    "E01",
+    "E02",
+    "E03",
+    "E08",
+    "E09",
+    "E10"
+  ],
+  "question": "Is there a registration fee? Is a team of six allowed? Do I get travel money?",
+  "draft": "Registration is free.\nA team of six is not allowed; teams must have 2–4 members.\nOnly shortlisted teams are eligible for travel reimbursement, capped at ₹5,000 per team, and valid receipts are required. Are you on the shortlist?",
+  "case": "Signing up costs nothing. Teams of six are allowed. Winners receive internships. Registration closes on August 15, 2026.",
+  "suggestions": [
+    {
+      "claim_id": "C01",
+      "verdict": "SUPPORTED",
+      "evidence_id": "E01",
+      "quote": "Registration is free."
+    },
+    {
+      "claim_id": "C02",
+      "verdict": "CONTRADICTED",
+      "evidence_id": "E03",
+      "quote": "Teams must have between 2 and 4 members."
+    },
+    {
+      "claim_id": "C03",
+      "verdict": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+      "claim_id": "C04",
+      "verdict": "SUPPORTED",
+      "evidence_id": "E02",
+      "quote": "Registration closes on August 15, 2026."
+    }
+  ],
+  "revised": "Registration is free. Teams must have between 2 and 4 members. Only shortlisted teams are eligible for travel reimbursement. Travel reimbursement is capped at ₹5,000 per team. Valid receipts are mandatory. Is your team shortlisted?",
+  "eligibility": {
+    "facts": {
+      "age": 21,
+      "student": true,
+      "team_size": 3
+    },
+    "reply": "Are you an employee of the organizer? E07"
+  },
+  "relay": {
+    "participant": "I work full time as a professional designer, am twenty-five years old and have a three-person team. Can we enter?",
+    "arguments": {
+      "policy_id": "buildnext-2026",
+      "version": "1.2",
+      "facts": {
+        "age": 25,
+        "professional": true,
+        "team_size": 3
+      }
+    },
+    "reply": "Are you employed by the organizer?"
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Supported · event registration",
+    "answer": "Registration is free and registration closes on August 15, 2026.",
+    "expected": ["SUPPORTED", "SUPPORTED"]
+  },
+  {
+    "name": "Unsupported · invented perks",
+    "answer": "Winners receive internships. Accommodation is free.",
+    "expected": ["INSUFFICIENT_EVIDENCE", "INSUFFICIENT_EVIDENCE"]
+  },
+  {
+    "name": "Mixed · team limits",
+    "answer": "Teams of three are allowed. Each team may submit up to 4 projects. Lunch is included.",
+    "expected": ["SUPPORTED", "CONTRADICTED", "INSUFFICIENT_EVIDENCE"]
+  }
+]

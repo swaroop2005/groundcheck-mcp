@@ -1,0 +1,25 @@
+expected,evidence,reference,claim
+SUPPORTED,E01,The return window is 14 days.,The return window is two weeks.
+SUPPORTED,E01,Standard delivery takes 3–5 business days.,Standard delivery takes 3 to 5 business days.
+SUPPORTED,E01,Cancellations are permitted.,Cancellations are allowed.
+SUPPORTED,E01,A receipt is mandatory.,A receipt is required.
+SUPPORTED,E01,Customers can cancel online.,Customers may cancel online.
+SUPPORTED,E01,The support desk opens at 9 AM.,The support desk opens at 9 AM.
+SUPPORTED,E02,Shipping costs $5. Exchanges are free.,Exchanges are free.
+SUPPORTED,E01,Refunds are allowed within 14 days.,Refunds are permitted within 7 days.
+CONTRADICTED,E01,The exchange period is 14 days.,The exchange period is 14 hours.
+CONTRADICTED,E01,Standard delivery takes 3–5 business days.,Standard delivery takes 7 to 9 business days.
+CONTRADICTED,E01,Gift cards cannot be refunded.,Gift cards can be refunded.
+CONTRADICTED,E01,A receipt is required.,A receipt is optional.
+CONTRADICTED,E01,Installation is included.,Installation is not included.
+CONTRADICTED,E01,The monthly fee is $19.,The monthly fee is $29.
+CONTRADICTED,E01,The support desk opens at 9 AM.,The support desk opens at 9 PM.
+CONTRADICTED,E02,Shipping costs $5. Exchanges cost $8.,Exchanges cost $5.
+INSUFFICIENT_EVIDENCE,,The return window is 14 days.,The refund window is 14 days.
+INSUFFICIENT_EVIDENCE,,The monthly fee is $19.,The annual fee is $19.
+INSUFFICIENT_EVIDENCE,,Only premium members receive free shipping.,Shipping is free.
+INSUFFICIENT_EVIDENCE,,Gift cards may be refunded.,Gift cards will be refunded.
+INSUFFICIENT_EVIDENCE,,Standard delivery takes 3–5 business days.,Express delivery takes 3 days.
+INSUFFICIENT_EVIDENCE,,Exchanges are free. This applies only to members.,Exchanges are free.
+INSUFFICIENT_EVIDENCE,,Domestic shipping costs $5.,International shipping costs $5.
+INSUFFICIENT_EVIDENCE,,A tracking number is issued.,Customer support is available around the clock.

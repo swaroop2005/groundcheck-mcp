@@ -1,0 +1,25 @@
+expected,evidence,claim
+SUPPORTED,E01,Registration is complimentary.
+SUPPORTED,E01,Signing up costs nothing.
+SUPPORTED,E02,"The registration deadline is August 15, 2026."
+SUPPORTED,E03,Teams of 3 are allowed.
+SUPPORTED,E03,A team of six is not allowed.
+SUPPORTED,E04,Teams can submit up to two projects.
+SUPPORTED,E09,"Travel reimbursement is limited to ₹5,000 per team."
+SUPPORTED,E10,Valid receipts are required.
+CONTRADICTED,E01,Registration costs ₹500.
+CONTRADICTED,E02,"Registration closes on August 20, 2026."
+CONTRADICTED,E03,Teams of six are allowed.
+CONTRADICTED,E03,The maximum team size is 2.
+CONTRADICTED,E04,Each team may submit up to 4 projects.
+CONTRADICTED,E08,All participants receive travel reimbursement.
+CONTRADICTED,E11,Late submissions are permitted.
+CONTRADICTED,E11,You can submit after the deadline.
+INSUFFICIENT_EVIDENCE,,Winners will get interviews.
+SUPPORTED|INSUFFICIENT_EVIDENCE,E01|,Registration is free and includes meals.
+INSUFFICIENT_EVIDENCE,,Accommodation is free.
+INSUFFICIENT_EVIDENCE,,Travel reimbursement is guaranteed to every shortlisted team.
+INSUFFICIENT_EVIDENCE,,Teams may have remote mentors.
+INSUFFICIENT_EVIDENCE,,Participation certificates are available.
+INSUFFICIENT_EVIDENCE,,Receipts must be uploaded by Friday.
+INSUFFICIENT_EVIDENCE,,Every team receives cloud credits.

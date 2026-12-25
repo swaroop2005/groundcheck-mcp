@@ -1,0 +1,13 @@
+expected,evidence,reference,claim
+SUPPORTED,E01,Returns are permitted within 14 days.,You have two weeks to return an item.
+SUPPORTED,E01,Customers may cancel before dispatch.,Customers can cancel before dispatch.
+SUPPORTED,E01,Express shipping takes 2 business days.,Express shipping takes two business days.
+SUPPORTED,E01,The store opens at 12 PM.,The store opens at 12:00.
+CONTRADICTED,E01,The membership fee is $50 per year.,The membership fee is $5 per year.
+CONTRADICTED,E01,Returns are not permitted for sale items.,Sale items can be returned.
+CONTRADICTED,E01,Standard shipping is free.,Standard shipping costs $4.99.
+CONTRADICTED,E01,The support desk closes at 18:30.,The support desk closes at 6:30 AM.
+INSUFFICIENT_EVIDENCE,,Cancellations are allowed. This benefit is limited to annual plans.,Cancellations are allowed.
+INSUFFICIENT_EVIDENCE,,Replacement shipping takes 2–4 days.,Replacement shipping takes 3 days.
+INSUFFICIENT_EVIDENCE,,A receipt is required.,A printed receipt is required.
+INSUFFICIENT_EVIDENCE,,Standard delivery is free if you spend over $100.,Standard delivery is free.
